@@ -1,7 +1,9 @@
 import React from "react";
 
-const Child = ({learn,build,deploy,setLearn,setBuild,setDeploy}) => {
-    
+const Child = ({todos,handleComplete}) => {
+    console.log(todos,handleComplete);
+    const {learn,build,deploy} = todos;
+    const {setLearn,setBuild,setDeploy} = handleComplete;
     return (
         <div>
             <h1>Child Component</h1>

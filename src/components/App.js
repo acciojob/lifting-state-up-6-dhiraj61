@@ -11,7 +11,7 @@ const App = () => {
   return (
     <div>
         <h1>Parent Component</h1>
-        <Child learn={learn} build={build} deploy={deploy} setLearn={setLearn} setBuild={setBuild} setDeploy={setDeploy}/>
+        <Child todos={{learn:learn,build:build,deploy:deploy}} handleComplete = {{setLearn:setLearn,setBuild:setBuild,setDeploy:setDeploy}} />
     </div>
   )
 }
